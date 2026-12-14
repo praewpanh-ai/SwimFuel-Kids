@@ -1,0 +1,8 @@
+{
+  "name": "Remix SwimFuel Kids",
+  "description": "เว็บแอปแนะนำและวางแผนโภชนาการสำหรับนักกีฬาว่ายน้ำเด็กอายุ 5–12 ปี คำนวณพลังงาน สัดส่วนสารอาหาร ตารางมื้อก่อนและหลังซ้อม พร้อมแผนการดื่มน้ำข้างสระ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
